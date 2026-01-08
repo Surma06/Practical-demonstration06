@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-color{
+    background-color: rgb(83, 229, 255);
+    
+}
+.img{
+    width: 50px;
+    height: 50px;
+}
+.hv:hover{
+    background-color: rgb(221, 217, 211);
+    border-radius: 10px;
+}
+.cart{
+    color: #0d00ff;
+}
+.nav-item a{
+    color: #160094;
+}
+.nav-co{
+    color: #160094;
+    font-size:2rem;
+}
+.carosel-ban{
+    height: 500px;
+   
+}
+.av{
+    width: 500px;
+    height: 330px;
+}
+.list{
+    border-radius: 30px;
+}
+.hv:hover{
+    background-color: rgb(177, 217, 251);
+    border-radius: 30px;
+}
+.banner{
+    border-radius: 10px;
+}
